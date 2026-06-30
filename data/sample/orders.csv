@@ -1,0 +1,7 @@
+order_id,customer_id,product_id,order_date,quantity,payment_method,order_status
+1001,1,101,2025-02-01,2,Credit Card,Completed
+1002,2,103,2025-02-03,1,PayPal,Completed
+1003,3,102,2025-02-04,1,Credit Card,Completed
+1004,1,105,2025-02-05,4,Debit Card,Completed
+1005,4,104,2025-02-07,2,Credit Card,Returned
+1006,5,101,2025-02-10,1,PayPal,Completed

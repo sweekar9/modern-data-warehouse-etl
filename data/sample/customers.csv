@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,city,state,created_at
+1,Ava,Patel,ava.patel@example.com,Austin,TX,2025-01-08
+2,Liam,Johnson,liam.johnson@example.com,Denver,CO,2025-01-12
+3,Sofia,Garcia,sofia.garcia@example.com,Seattle,WA,2025-01-15
+4,Noah,Kim,noah.kim@example.com,Chicago,IL,2025-01-20
+5,Mia,Wilson,mia.wilson@example.com,Boston,MA,2025-01-25
